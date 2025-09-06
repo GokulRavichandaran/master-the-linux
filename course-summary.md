@@ -7,7 +7,7 @@
 3. [Linux File System](./Beginner/3.linux-file-system.md)
 4. [Shell Basics](./Beginner/4.shell-basics.md)
 5. [Common Commands](./Beginner/5.common-commands.md)
-6. [File (View and Edit)](./Beginner/6.file(view and edit).md)
+6. [File (View and Edit)](./Beginner/6.file-view-and-edit.md)
 7. [Permission and Ownership](./Beginner/7.permission-and-ownership.md)
 8. [Links](./Beginner/8.links.md)
 9. [File Compression](./Beginner/9.file-compression.md)
