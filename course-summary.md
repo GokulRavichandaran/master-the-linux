@@ -15,7 +15,7 @@
 
 ## 🟡 **Intermediate Section – System Usage & Admin**
 
-1. [Process Management](./intermediate/11.process-management.md)
+1. [Process Management](./intermediate/1.process-management.md)
 2. [Jobs & Scheduling](./intermediate/12.jobs-and-scheduling.md)
 3. [Package Management](./intermediate/13.package-management.md)
 4. [Disk Management](./intermediate/14.disk-management.md)
